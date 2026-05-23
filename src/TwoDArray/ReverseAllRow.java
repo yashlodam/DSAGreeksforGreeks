@@ -1,0 +1,64 @@
+package TwoDArray;
+
+public class ReverseAllRow {
+
+	public static void main(String[] args) {
+		// Reverse all rows of a given matrix.
+		
+		int[][] arr = {{2,8,3,4,7},{7,2,1,6,3},{5,5,4,1,4},{3,1,8,2,6}};
+		
+		for(int i=0;i<arr.length;i++) {
+			int j = 0;
+			int k = arr[0].length-1;
+			while(j<k) {
+				int temp = arr[i][k];
+				arr[i][k] = arr[i][j];
+				arr[i][j] = temp;
+				j++;
+				k--;
+			}
+		}
+
+			
+			
+		  
+		
+		
+		for(int i=0;i<arr.length;i++) {
+			for(int j=0;j<arr[0].length;j++) {
+				System.out.print(arr[i][j]+" ");
+			}
+			System.out.println();
+		}
+		
+		
+		System.out.println("Reversing the column *********************************8");
+		
+		for(int i = 0;i<arr[0].length;i++) {
+			
+			int j = 0;
+			int k = arr.length-1;
+			while(j<k) {
+				int temp = arr[k][i];
+				arr[k][i] = arr[j][i];
+				arr[j][i] = temp;
+				j++;
+				k--;
+			}
+		}
+		
+		
+		for(int i=0;i<arr.length;i++) {
+			for(int j=0;j<arr[0].length;j++) {
+				System.out.print(arr[i][j]+" ");
+			}
+			System.out.println();
+		}
+
+		
+		
+		
+	}
+	
+
+}
